@@ -63,7 +63,6 @@ This repository contains data for different metabolic graphs and their associate
   *(Extracted using COBRApy functions from the SBML model)*
 
 - **Feature folder**
-  - **Damiani approach**
     - All sampled fluxes (CHRR)
     - All sampled fluxes (CBS)
     - Sampled statistics (mean, median, mode) - CBS
@@ -71,8 +70,6 @@ This repository contains data for different metabolic graphs and their associate
     - Sensitivity analysis - CBS
     - Sensitivity analysis - CHRR
     - KO simulation results  
-      *(Fabio: compute a unified score using ratio between the two columns)*
-
 
 - **Label folder**
   - CERES normalized scores
