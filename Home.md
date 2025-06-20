@@ -36,7 +36,6 @@ For generating reaction labels:
 - **CERES**: gene-level scores are converted to reaction-level:
   - `min()` for AND relationships
   - `max()` for OR relationships
-- **scFEA**: modules use the `min()` score among their reactions, since modules represent reaction chains where a single essential step can be decisive
 
 ---
 
